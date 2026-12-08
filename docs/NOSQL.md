@@ -10,6 +10,12 @@
 curl -H "x-api-key: $API_KEY" "$API_URL/sensors/temp-1/history?limit=3&source=nosql"
 ```
 
+![Історія з DynamoDB](img/history-nosql.png)
+
+Повідомлення temp-broken, яке не вдалося обробити: у PostgreSQL його немає, у DynamoDB є.
+
+![temp-broken у PostgreSQL і DynamoDB](img/temp-broken-sql-vs-nosql.png)
+
 ## Запит історії
 
 PostgreSQL:

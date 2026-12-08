@@ -22,9 +22,19 @@ python local_receiver.py
 INGEST_URL=http://localhost:8080 API_KEY=test DURATION_SEC=15 python emulator.py
 ```
 
+![Локальний запуск](../docs/img/emulator-local.png)
+
 ## Docker
 
 ```bash
 docker build -t iot-emulator .
 docker run --rm -e INGEST_URL=$INGEST_URL -e API_KEY=$API_KEY iot-emulator
 ```
+
+Запуск у Docker з локальним приймачем:
+
+![Docker](../docs/img/emulator-docker.png)
+
+Запуск у Docker з AWS (5 хвилин):
+
+![Docker з AWS](../docs/img/emulator-aws.png)
